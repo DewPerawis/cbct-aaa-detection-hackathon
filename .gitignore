@@ -1,0 +1,20 @@
+# Medical data stays out of Git
+data/
+labeled_data/
+*.dcm
+*.nii*
+*.zip
+
+# Weights and run outputs
+*.pth
+*.pt
+runs/
+prediction.csv
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+.ipynb_checkpoints/

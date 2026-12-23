@@ -1,0 +1,27 @@
+{
+  "epochs_run": 27,
+  "best_checkpoint": {
+    "epoch": 20,
+    "train_loss": 0.3639,
+    "train_macro_f1": 0.8485,
+    "val_loss": 0.555,
+    "val_macro_f1": 0.7362
+  },
+  "peak_val_macro_f1": {
+    "epoch": 21,
+    "train_loss": 0.3373,
+    "train_macro_f1": 0.8633,
+    "val_loss": 0.5638,
+    "val_macro_f1": 0.7392
+  },
+  "last_epoch": {
+    "epoch": 27,
+    "train_loss": 0.2463,
+    "train_macro_f1": 0.8997,
+    "val_loss": 0.6193,
+    "val_macro_f1": 0.7261
+  },
+  "decision_threshold": 0.449,
+  "split": "first 70% of rows for training, last 30% for validation, not grouped by patient",
+  "note": "Validation scores from one recorded run. The threshold is not a score."
+}

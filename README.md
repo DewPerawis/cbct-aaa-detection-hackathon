@@ -1,6 +1,6 @@
 # Alveolar Antral Artery (AAA) Detection in CBCT Images
 
-**1st Place, MUICT Hackathon 2024** (Team WeAreGroooot)
+**1st Place, MUICT AI Club Hackathon 2024** (Team WeAreGroooot)
 
 A PyTorch classifier that predicts which alveolar antral artery labels apply to a dental cone-beam CT (CBCT) slice. This small artery runs along the wall of the maxillary sinus, and surgeons need to know where it is before a sinus lift or implant.
 
@@ -87,4 +87,4 @@ tests/                Unit tests
 
 ## Competition context
 
-MUICT Hackathon 2024, Faculty of ICT, Mahidol University.
+MUICT AI Club Hackathon 2024, organized by the AI student club of the Faculty of ICT, Mahidol University.
